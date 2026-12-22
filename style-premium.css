@@ -421,3 +421,49 @@ footer .copyright {
     width: 100%;
   }
 }
+/* CLEAR & PREMIUM BUTTONS */
+
+.button {
+  min-height: 52px;
+  padding: 14px 26px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .3px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, .15);
+  cursor: pointer;
+}
+
+.gold-button {
+  background: #d5a653;
+  color: #25130f;
+  border: 2px solid #f0c77e;
+}
+
+.gold-button:hover {
+  background: #f0c77e;
+  color: #35151c;
+}
+
+.outline-button {
+  background: #fffdf8;
+  color: #641e2b;
+  border: 2px solid #fffdf8;
+}
+
+.light-button {
+  background: #fffdf8;
+  color: #641e2b;
+  border: 2px solid #fffdf8;
+}
+
+.outline-button:hover,
+.light-button:hover {
+  background: #f0c77e;
+  color: #35151c;
+}
+
+.button:focus-visible {
+  outline: 3px solid #f0c77e;
+  outline-offset: 4px;
+}
