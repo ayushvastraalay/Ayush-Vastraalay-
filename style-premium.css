@@ -509,3 +509,8 @@ footer .copyright {
     font-size: 58px;
   }
 }
+.hero .hero-content h1 {
+  font-size: 75px !important;
+  letter-spacing: 2px !important;
+  transform: scale(1.05);
+}
