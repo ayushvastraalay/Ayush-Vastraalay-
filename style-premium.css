@@ -467,3 +467,31 @@ footer .copyright {
   outline: 3px solid #f0c77e;
   outline-offset: 4px;
 }
+/* PREMIUM BRAND TITLE */
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 7vw, 82px);
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #f3d49e;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, .45);
+  line-height: 1.2;
+  margin: 25px 0 18px;
+}
+
+.hero h1::after {
+  content: "";
+  display: block;
+  width: 95px;
+  height: 3px;
+  background: linear-gradient(90deg, #bd9253, #f5dfb5);
+  margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+  .hero h1 {
+    font-size: 47px;
+    letter-spacing: 1px;
+  }
+}
