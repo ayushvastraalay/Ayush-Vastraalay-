@@ -495,3 +495,8 @@ footer .copyright {
     letter-spacing: 1px;
   }
 }
+.header .brand {
+  font-size: 30px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px;
+}
